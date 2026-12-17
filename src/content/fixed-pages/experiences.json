@@ -75,18 +75,6 @@
   ],
   "events": [
     {
-      "title": "Ölbéli mondókázás és ének",
-      "date": "2026-12-16T10:00:00.000Z",
-      "manual": false,
-      "link": "https://kulturaliskozpont.com/esemeny/olbeli-mondokazas-es-enek/561"
-    },
-    {
-      "title": "Sybill - Rátonyi Róbert Színház",
-      "date": "2026-12-16T19:00:00.000Z",
-      "manual": false,
-      "link": "https://kulturaliskozpont.com/esemeny/sybill--ratonyi-robert-szinhaz/550"
-    },
-    {
       "title": "Bátori Karácsony, Negyedik Adventi gyertyagyújtás",
       "date": "2026-12-20T16:00:00.000Z",
       "manual": false,
@@ -127,6 +115,12 @@
       "date": "2027-01-13T14:00:00.000Z",
       "manual": false,
       "link": "https://kulturaliskozpont.com/esemeny/pom-pom--gomboc-artur-a-vilag-korul--ratonyi-robert-szinhaz/545"
+    },
+    {
+      "title": "Ónlakodalom - Lakatos László 10 év best ofja",
+      "date": "2027-01-15T18:00:00.000Z",
+      "manual": false,
+      "link": "https://kulturaliskozpont.com/esemeny/onlakodalom--lakatos-laszlo-10-ev-best-ofja/556"
     }
   ]
 }
